@@ -9,6 +9,7 @@ Arquitectura: pantallas (`src/app`) → componentes (`src/components`) → estad
 ```
 app.json / app.config.ts     Config Expo (nombre, permisos cámara/fotos, plugins); EXPO_BASE_URL → baseUrl web
 CLAUDE.md                    Memoria y reglas para Claude Code
+.claude/skills/ffmpeg-skill/ Skill de terceros (MIT, kajisho5/ffmpeg-skill 5.6.8) para editar video/audio; ajena a la app
 PROJECT_MAP.md               Este mapa
 src/app/                     RUTAS (Expo Router)
   _layout.tsx                Raíz: SafeArea + StoreProvider + puerta de onboarding + Tabs (3 pestañas) + DialogHost
